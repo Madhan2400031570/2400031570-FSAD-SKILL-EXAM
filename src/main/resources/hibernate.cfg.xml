@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-configuration>
+
+ <session-factory>
+
+  <!-- JDBC Connection Properties -->
+
+  <property name="hibernate.connection.driver_class">
+   com.mysql.cj.jdbc.Driver
+  </property>
+
+  <property name="hibernate.connection.url">
+   jdbc:mysql://localhost:3306/fsadexam
+  </property>
+
+  <property name="hibernate.connection.user">
+   root
+  </property>
+
+  <property name="hibernate.connection.password">madhan@18</property>
+
+	<property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+  <!-- Automatically create/update tables -->
+
+  <property name="hibernate.hbm2ddl.auto">
+   create
+  </property>
+
+  <!-- Show SQL in console -->
+
+  <property name="hibernate.show_sql">
+   true
+  </property>
+
+  <property name="hibernate.format_sql">
+   true
+  </property>
+
+  <!-- Entity mapping -->
+
+  <mapping class="com.klef.fsad.exam.Movie"/>
+
+ </session-factory>
+
+</hibernate-configuration>
